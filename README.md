@@ -16,7 +16,7 @@ sudo apt install build-essential
 
 ```bash
 git clone https://github.com/88nt0/tarea3-so.git
-cd tarea3-so
+cd tarea3-SO
 make
 ```
 
